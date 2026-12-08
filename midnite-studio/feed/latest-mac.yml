@@ -1,11 +1,11 @@
-version: 0.0.6
+version: 0.0.7
 files:
-  - url: midnite-studio-0.0.6-arm64.zip
-    sha512: hMtd2f8MaB+ztMIMSc//zkzscNy91vJRvl6JxMzcoqY4GjSUTIpan/OnIA5cO9aK+WRG+g1+STM8OpTc8WU3Sg==
-    size: 295757041
-  - url: midnite-studio-0.0.6-arm64.dmg
-    sha512: RN0m5S8mncKqhCMXyvkHHuMFIdp+2Fbv4/7XPnnnopYMdAzpZ+L4LZDbx+YfFNIx24YBjV0EV5Sl4PPiRtzo9w==
-    size: 304241493
-path: midnite-studio-0.0.6-arm64.zip
-sha512: hMtd2f8MaB+ztMIMSc//zkzscNy91vJRvl6JxMzcoqY4GjSUTIpan/OnIA5cO9aK+WRG+g1+STM8OpTc8WU3Sg==
-releaseDate: '2026-10-31T13:26:25.737Z'
+  - url: midnite-studio-0.0.7-arm64.zip
+    sha512: p6os5yHwsWXOG5OojJYCk48JXmfG3pJsK2DtlKwDl4KM6ZGZL3a5YHCp8E2SO9eM2ilSr+sv9w8EOSmdqe+0gw==
+    size: 300834407
+  - url: midnite-studio-0.0.7-arm64.dmg
+    sha512: yngvkkb/tEFz9vvSobMVbNQegR7dV7UFCPZP86U/m/7JhT5bXqBI1J3O9DbV02YCQ87ZDfOBhgaCkUnlAVmEjg==
+    size: 309437801
+path: midnite-studio-0.0.7-arm64.zip
+sha512: p6os5yHwsWXOG5OojJYCk48JXmfG3pJsK2DtlKwDl4KM6ZGZL3a5YHCp8E2SO9eM2ilSr+sv9w8EOSmdqe+0gw==
+releaseDate: '2026-12-08T08:27:10.883Z'
