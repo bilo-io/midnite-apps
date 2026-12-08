@@ -1,78 +1,114 @@
 {
   "schemaVersion": 1,
-  "runtimeVersion": "0.0.6",
+  "runtimeVersion": "0.0.7",
   "apps": [
     {
       "id": "studio",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-studio/v0.0.6/midnite-studio-0.0.6-arm64.zip",
-      "size": 295757041,
-      "sha256": "295ec459354c1f1b88c28ed426b9c5454919618d99c61e10198090976b04f30e",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-studio/v0.0.7/midnite-studio-0.0.7-arm64.zip",
+      "size": 300834407,
+      "sha256": "ca6c82e3578978d3e905531689ffaf1aed83de140c659cdf553abc860ab0b7dd",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "agents",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-agents-0.0.6-bundle.zip",
-      "size": 4515922,
-      "sha256": "df245f7fa9fc5bf2150a8294738aa49d25e829011d071ea45223aa97fa1f2a9f",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-agents-0.0.7-bundle.zip",
+      "size": 5050670,
+      "sha256": "e95d98b323841d8d2a85c4c0203ef3ed3f80ad4cc7d5a0c4ec9bf9e5004530ca",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "browser",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-browser-0.0.6-bundle.zip",
-      "size": 2059361,
-      "sha256": "4c38681ebf8e145440c1a63cf3f17f3f1fee31449817205fdc81dd9eff7549a3",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-browser-0.0.7-bundle.zip",
+      "size": 2393626,
+      "sha256": "931bffbc21c92b6f8c7f3e7fd2bf30ff95278e652c050cab4403822c2e824c8a",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
-      "id": "gamer",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-gamer-0.0.6-bundle.zip",
-      "size": 9809688,
-      "sha256": "beb814c362b0cf9bfe1693d50fc3b27530ed94ea97514bb4f3cffa47d9e29878",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "id": "gamedev",
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-gamedev-0.0.7-bundle.zip",
+      "size": 12348919,
+      "sha256": "c47b6713541cc1ab6e0736ff5ff038eeb610ba2135ad4978edbe82018cbe933e",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
+    },
+    {
+      "id": "git",
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-git-0.0.7-bundle.zip",
+      "size": 2143302,
+      "sha256": "cbdd193589d422d33cc22b994f730df5d61dfdc4ee2ba868d0b6981fa2b34434",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
+    },
+    {
+      "id": "health",
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-health-0.0.7-bundle.zip",
+      "size": 1894628,
+      "sha256": "3a5465e00c8695788e4ae10ed36eece969cb8c48dbcdfe6234e0e436cac88765",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "media",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-media-0.0.6-bundle.zip",
-      "size": 2435033,
-      "sha256": "bd748b4b6836850bbb79bec76e546a8dae295d930254203480649642b4cc6ac3",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-media-0.0.7-bundle.zip",
+      "size": 2714830,
+      "sha256": "4e5a2ac3be948a0dbecd6a1a511d74beff56b6f361c08871cc3e91bb8b0b585a",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "mind",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-mind-0.0.6-bundle.zip",
-      "size": 1753655,
-      "sha256": "559e53c5f133f7d37264d9b369228231654445912025c3d8a363b4b66edce84b",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-mind-0.0.7-bundle.zip",
+      "size": 2474175,
+      "sha256": "fb4214aee73cd1a1d7496fe2f2ba6a60bb5a350097430dca6771d7fee0918a84",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "money",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-money-0.0.6-bundle.zip",
-      "size": 1648328,
-      "sha256": "fe32cf5eaaaa6afdb9dcd1de69135e8b9d5cb737bdd2145509e05d771f97f34e",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-money-0.0.7-bundle.zip",
+      "size": 2016132,
+      "sha256": "31fddf5ed675fb80e58dbf9152a0b59c8187c398b93715a7cb60b19a9352bea5",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
+    },
+    {
+      "id": "science",
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-science-0.0.7-bundle.zip",
+      "size": 3315786,
+      "sha256": "67be51a01d6b979a491af5f79ace23b8205474e74f696cc6a0b8be8e93a7894e",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
+    },
+    {
+      "id": "startup",
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-startup-0.0.7-bundle.zip",
+      "size": 2102317,
+      "sha256": "8e433e5aa68fbd409356827bc80ededf4767f15182a243c27e0746ef208bfabe",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     },
     {
       "id": "vanguard",
-      "version": "0.0.6",
-      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.6/midnite-vanguard-0.0.6-bundle.zip",
-      "size": 1664490,
-      "sha256": "ecd0a2fe93c045a1fedd5d1c2a9dfe9ae6a5403cfe81d594570ea2f637c75ea8",
-      "minimumRuntimeVersion": "0.0.6",
-      "releasedAt": "2026-10-31T13:29:37Z"
+      "version": "0.0.7",
+      "bundleUrl": "https://github.com/bilo-io/midnite-apps/releases/download/midnite-launcher/v0.0.7/midnite-vanguard-0.0.7-bundle.zip",
+      "size": 2011165,
+      "sha256": "6e92d8c9d132b8978dca35b79fa9d02e6ee28098fcf1187819e27a39531c6e02",
+      "minimumRuntimeVersion": "0.0.7",
+      "releasedAt": "2026-12-08T08:32:40Z"
     }
   ]
 }

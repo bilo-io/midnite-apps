@@ -1,11 +1,11 @@
-version: 0.0.6
+version: 0.0.7
 files:
-  - url: midnite-launcher-0.0.6-arm64.zip
-    sha512: pBLYVm/mhhEBkpxGZD9B+CLo4L4ayPzOWdzNC11vTP5SaGAZlufHK5H1aKzDoWpN+/RhwtQ7SSeDh+IQlCI1QA==
-    size: 117497802
-  - url: midnite-launcher-0.0.6-arm64.dmg
-    sha512: NX9F5icNQGG6/W9Qxy9d+1SQ/XiBDNKjgOU12IY3OEhgT7sDNFObJNmrJzXKQIx9lk/LuXLSgDOseACoSCfcbg==
-    size: 121515958
-path: midnite-launcher-0.0.6-arm64.zip
-sha512: pBLYVm/mhhEBkpxGZD9B+CLo4L4ayPzOWdzNC11vTP5SaGAZlufHK5H1aKzDoWpN+/RhwtQ7SSeDh+IQlCI1QA==
-releaseDate: '2026-10-31T13:27:34.057Z'
+  - url: midnite-launcher-0.0.7-arm64.zip
+    sha512: 7MlcfqGeOmZR5ayKeriDSEI5IMV1+Dopb5DVBI4xeKJd5aplL7Vp7V4UEYVKghiZyRqpltJomtt17DQbRC3+Rg==
+    size: 117641950
+  - url: midnite-launcher-0.0.7-arm64.dmg
+    sha512: qXpsQqpLQNbi/VNS4yg9R82sQ228t798JL25cwbSOvbWt1L5hVfxrwN9wlAelJTHgQ6+kCMV3yBkgwjO2Gw+xg==
+    size: 121691416
+path: midnite-launcher-0.0.7-arm64.zip
+sha512: 7MlcfqGeOmZR5ayKeriDSEI5IMV1+Dopb5DVBI4xeKJd5aplL7Vp7V4UEYVKghiZyRqpltJomtt17DQbRC3+Rg==
+releaseDate: '2026-12-08T08:28:31.468Z'
